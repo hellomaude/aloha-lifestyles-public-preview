@@ -1,0 +1,45 @@
+{
+  "source_hashes": {
+    "wordmark": "9593a93d83c329f2d18fcd878d921b28d7aac5b76b6ed90ce4d3a91cef57d765",
+    "shoreline": "0b74f2204f2e25ff86f11e005ec0f17f539a1f85b119896cf9b58f118d277c8f"
+  },
+  "targets": [
+    {
+      "name": "desktop",
+      "size": [
+        1920,
+        1200
+      ],
+      "logo_xy": [
+        560,
+        342
+      ],
+      "logo_size": [
+        800,
+        515
+      ],
+      "mp4_bytes": 462736,
+      "webm_bytes": 313232,
+      "poster_bytes": 223274
+    },
+    {
+      "name": "mobile",
+      "size": [
+        1080,
+        1920
+      ],
+      "logo_xy": [
+        102,
+        678
+      ],
+      "logo_size": [
+        875,
+        563
+      ],
+      "mp4_bytes": 369656,
+      "webm_bytes": 265622,
+      "poster_bytes": 194824
+    }
+  ],
+  "notes": "Deterministic composite: base white-washed reversed shoreline, fixed exact wordmark at one coordinate, moving diagonal tide matte in front, clipped sea-glass duplicate for submerged exact geometry."
+}
